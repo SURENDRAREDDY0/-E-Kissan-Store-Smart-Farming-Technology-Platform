@@ -138,5 +138,5 @@ Agriculture is the backbone of India's economy, yet smallholder farmers remain c
 ## 👤 Author
 
 **Kalluri Surendra Reddy**
-📧 your.email@example.com
-🔗 [LinkedIn](https://linkedin.com/in/your-profile)
+📧 surendrareddykalluri7@gmail.com
+🔗 [LinkedIn](https://www.linkedin.com/in/kalluri-surendra-reddy-8a50b0223/)
